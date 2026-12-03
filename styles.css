@@ -142,7 +142,18 @@ h1 em { color: #729b61; font-family: Georgia, serif; font-weight: 400; }
 .form-card span { display: block; height: 9px; margin: 0 0 20px; background: #d7e0e5; border-radius: 5px; }.form-card span:nth-child(2) { width: 75%; }.form-card b { position: absolute; right: -18px; bottom: -12px; width: 48px; height: 48px; display: grid; place-items: center; background: var(--green); color: white; border-radius: 50%; }
 .web-art { background: #e8dfd2; }.browser-card { width: 180px; height: 140px; background: white; border-radius: 8px; position: relative; display: grid; place-items: center; box-shadow: 0 18px 35px rgba(99,78,55,.12); }
 .browser-card i { position: absolute; top: 12px; width: 7px; height: 7px; border-radius: 50%; background: #d3cabb; }.browser-card i:nth-child(1){left:14px}.browser-card i:nth-child(2){left:26px}.browser-card i:nth-child(3){left:38px}.browser-card b { color: #71836a; font: 700 28px "Manrope"; }
+.tracker-art { background: #e0e9dd; }
+.tracker-sheet { width: 230px; padding: 18px; background: white; border-radius: 8px; box-shadow: 0 18px 35px rgba(55,78,62,.12); transform: rotate(-3deg); }
+.tracker-header { display: flex; gap: 5px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.tracker-header span { width: 7px; height: 7px; border-radius: 50%; background: #bdd0b7; }
+.tracker-sheet > div:not(.tracker-header) { display: grid; grid-template-columns: 8px 1fr 30px; gap: 8px; align-items: center; padding: 10px 0; border-bottom: 1px solid #edf0ea; }
+.tracker-sheet > div:not(.tracker-header) i { width: 7px; height: 7px; border-radius: 2px; background: #b6d59d; }
+.tracker-sheet > div:not(.tracker-header) i:last-child { width: 30px; height: 6px; background: #e5ebe2; }
+.tracker-sheet b { color: #758176; font: 500 9px "DM Sans", sans-serif; }
 .project-info { padding: 26px 28px 30px; }.project-info p { margin: 0 0 8px; color: #7b887f; text-transform: uppercase; letter-spacing: 1.5px; font-size: 10px; font-weight: 700; }.project-info h3 { margin: 0 0 18px; font-size: 21px; }
+.project-info p.project-description { margin: -5px 0 16px; color: var(--muted); text-transform: none; letter-spacing: 0; font-size: 13px; font-weight: 400; line-height: 1.6; }
+.project-link { display: inline-block; margin-bottom: 16px; color: var(--green); font-size: 12px; font-weight: 700; }
+.project-link span { margin-left: 5px; }
 .tags { display: flex; flex-wrap: wrap; gap: 7px; }.tags span { border: 1px solid var(--line); border-radius: 999px; padding: 7px 10px; color: var(--muted); font-size: 10px; }
 
 .skills-grid { display: grid; grid-template-columns: repeat(4,1fr); margin-top: 55px; border-top: 1px solid var(--line); }
