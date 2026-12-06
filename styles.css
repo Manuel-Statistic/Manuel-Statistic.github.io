@@ -143,13 +143,31 @@ h1 em { color: #729b61; font-family: Georgia, serif; font-weight: 400; }
 .web-art { background: #e8dfd2; }.browser-card { width: 180px; height: 140px; background: white; border-radius: 8px; position: relative; display: grid; place-items: center; box-shadow: 0 18px 35px rgba(99,78,55,.12); }
 .browser-card i { position: absolute; top: 12px; width: 7px; height: 7px; border-radius: 50%; background: #d3cabb; }.browser-card i:nth-child(1){left:14px}.browser-card i:nth-child(2){left:26px}.browser-card i:nth-child(3){left:38px}.browser-card b { color: #71836a; font: 700 28px "Manrope"; }
 .tracker-art { background: #e0e9dd; }
-.tracker-sheet { width: 230px; padding: 18px; background: white; border-radius: 8px; box-shadow: 0 18px 35px rgba(55,78,62,.12); transform: rotate(-3deg); }
-.tracker-header { display: flex; gap: 5px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
-.tracker-header span { width: 7px; height: 7px; border-radius: 50%; background: #bdd0b7; }
-.tracker-sheet > div:not(.tracker-header) { display: grid; grid-template-columns: 8px 1fr 30px; gap: 8px; align-items: center; padding: 10px 0; border-bottom: 1px solid #edf0ea; }
-.tracker-sheet > div:not(.tracker-header) i { width: 7px; height: 7px; border-radius: 2px; background: #b6d59d; }
-.tracker-sheet > div:not(.tracker-header) i:last-child { width: 30px; height: 6px; background: #e5ebe2; }
-.tracker-sheet b { color: #758176; font: 500 9px "DM Sans", sans-serif; }
+.tracker-dashboard { width: 92%; max-width: 430px; padding: 13px; background: #fff; border: 1px solid #d5dfd4; border-radius: 7px; box-shadow: 0 14px 30px rgba(55,78,62,.12); }
+.tracker-topbar { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-bottom: 9px; border-bottom: 1px solid #e8ece8; }
+.tracker-topbar strong { font: 700 9px "Manrope", sans-serif; color: #244d3d; }
+.tracker-topbar > span { padding: 3px 6px; border-radius: 999px; background: #eff5e9; color: #54744b; font-size: 6px; font-weight: 700; letter-spacing: .7px; }
+.tracker-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 9px 0; }
+.tracker-kpis div { padding: 6px; background: #eff5fa; text-align: center; }
+.tracker-kpis span, .tracker-kpis b { display: block; }
+.tracker-kpis span { color: #536d80; font-size: 6px; }
+.tracker-kpis b { margin-top: 3px; color: #315a7c; font: 700 8px "Manrope", sans-serif; }
+.tracker-charts { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+.tracker-chart { padding: 7px; border: 1px solid #e8ece8; }
+.tracker-chart > strong { color: #66746b; font: 600 6px "DM Sans", sans-serif; }
+.tracker-bars { height: 38px; display: flex; align-items: end; gap: 5px; padding: 5px 3px 0; border-bottom: 1px solid #dfe5df; }
+.tracker-bars i { flex: 1; height: 38%; border-radius: 2px 2px 0 0; background: #7898b4; }
+.tracker-bars i:nth-child(2) { height: 72%; }
+.tracker-bars i:nth-child(3) { height: 52%; }
+.tracker-bars i:nth-child(4) { height: 88%; background: #bddb93; }
+.tracker-bars i:nth-child(5) { height: 62%; }
+.tracker-bars-alt i { background: #91aa7f; }
+.tracker-bars-alt i:nth-child(2) { height: 45%; }
+.tracker-bars-alt i:nth-child(3) { height: 86%; }
+.tracker-bars-alt i:nth-child(4) { height: 58%; background: #bddb93; }
+.tracker-bars-alt i:nth-child(5) { height: 72%; }
+.tracker-tabs { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+.tracker-tabs span { padding: 4px 6px; border-radius: 3px; background: #f3f5f2; color: #637168; font-size: 6px; }
 .curriculum-art { background: #e9e2d6; }
 .curriculum-pages {
   width: 250px; min-height: 155px; padding: 22px 24px; background: #fffefa;
@@ -184,8 +202,13 @@ h1 em { color: #729b61; font-family: Georgia, serif; font-weight: 400; }
   display: inline-block; padding: 7px 10px; border: 1px solid var(--line);
   border-radius: 999px; color: var(--muted); font-size: 10px;
 }
-.certificate-link { display: block; margin-top: 18px; color: var(--green); font-size: 12px; font-weight: 700; }
-.certificate-link span { margin-left: 5px; }
+.certificate-link {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 18px;
+  padding: 11px 15px; border-radius: 999px; background: var(--green);
+  color: white; font-size: 12px; font-weight: 700;
+  transition: background .2s, transform .2s;
+}
+.certificate-link:hover { background: #19372b; transform: translateY(-1px); }
 
 .contact { min-height: 370px; display: grid; grid-template-columns: 1fr 260px; align-items: center; gap: 60px; padding: 70px 10.5%; background: var(--lime); }
 .contact .eyebrow { color: var(--green); }.contact-copy h2 { max-width: 750px; }.contact-copy > p:last-child { color: #53665a; }
