@@ -150,6 +150,17 @@ h1 em { color: #729b61; font-family: Georgia, serif; font-weight: 400; }
 .tracker-sheet > div:not(.tracker-header) i { width: 7px; height: 7px; border-radius: 2px; background: #b6d59d; }
 .tracker-sheet > div:not(.tracker-header) i:last-child { width: 30px; height: 6px; background: #e5ebe2; }
 .tracker-sheet b { color: #758176; font: 500 9px "DM Sans", sans-serif; }
+.curriculum-art { background: #e9e2d6; }
+.curriculum-pages {
+  width: 250px; min-height: 155px; padding: 22px 24px; background: #fffefa;
+  border-left: 5px solid #78936d; box-shadow: 0 18px 35px rgba(99,78,55,.12);
+  transform: rotate(2deg);
+}
+.curriculum-label { color: #78936d; font-size: 8px; font-weight: 700; letter-spacing: 1.4px; }
+.curriculum-pages strong { display: block; margin-top: 12px; color: var(--ink); font: 700 17px/1.25 "Manrope", sans-serif; }
+.curriculum-lines { display: flex; gap: 5px; margin: 12px 0 9px; }
+.curriculum-lines i { width: 28px; height: 3px; border-radius: 3px; background: #d5dfcc; }
+.curriculum-step { color: var(--muted); font-size: 8px; }
 .project-info { padding: 26px 28px 30px; }.project-info p { margin: 0 0 8px; color: #7b887f; text-transform: uppercase; letter-spacing: 1.5px; font-size: 10px; font-weight: 700; }.project-info h3 { margin: 0 0 18px; font-size: 21px; }
 .project-info p.project-description { margin: -5px 0 16px; color: var(--muted); text-transform: none; letter-spacing: 0; font-size: 13px; font-weight: 400; line-height: 1.6; }
 .project-link { display: inline-block; margin-bottom: 16px; color: var(--green); font-size: 12px; font-weight: 700; }
