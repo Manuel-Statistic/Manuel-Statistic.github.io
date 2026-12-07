@@ -5,63 +5,101 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portfolio of Immanuel Isanya — actuarial science graduate, data analyst, and technology solutions professional."
+      content="Immanuel Isanya is an Actuarial Science with IT graduate exploring data analytics, technology, AI, and digital innovation to solve practical problems."
     />
-    <title>Immanuel Isanya | Data & Technology</title>
+    <title>Immanuel Isanya | Data, Technology &amp; Actuarial Science</title>
+    <link rel="canonical" href="https://manuel-statistic.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://manuel-statistic.github.io/" />
+    <meta property="og:title" content="Immanuel Isanya | Data, Technology &amp; Actuarial Science" />
+    <meta
+      property="og:description"
+      content="Actuarial Science with IT graduate exploring data analytics, technology, AI, and digital innovation."
+    />
+    <meta property="og:image" content="https://manuel-statistic.github.io/assets/immanuel-isanya.jpg" />
+    <meta property="og:image:alt" content="Immanuel Isanya working on his laptop" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Immanuel Isanya | Data, Technology &amp; Actuarial Science" />
+    <meta
+      name="twitter:description"
+      content="Actuarial Science with IT graduate exploring data analytics, technology, AI, and digital innovation."
+    />
+    <meta name="twitter:image" content="https://manuel-statistic.github.io/assets/immanuel-isanya.jpg" />
+    <meta name="theme-color" content="#101318" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script>
+      try {
+        if (localStorage.getItem("immanuel-portfolio-theme") === "light") {
+          document.documentElement.dataset.theme = "light";
+        }
+      } catch (error) {
+        console.warn("Theme preference could not be loaded; using dark theme.", error);
+      }
+    </script>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="page-shell">
+    <div class="page-shell" id="top">
+      <a class="skip-link" href="#main-content">Skip to content</a>
       <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="#top" aria-label="Immanuel Isanya home">
           <span class="brand-mark">II</span>
           <span>Immanuel Isanya</span>
         </a>
-        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
-          <span></span><span></span>
-          <span class="sr-only">Toggle menu</span>
-        </button>
         <div class="nav-links" id="nav-links">
           <a href="#about">About</a>
           <a href="#work">Experience</a>
           <a href="#projects">Projects</a>
           <a class="nav-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
         </div>
+        <div class="nav-controls">
+          <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+            <span class="theme-toggle-icon" aria-hidden="true">☼</span>
+          </button>
+          <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span>
+          </button>
+        </div>
       </nav>
 
-      <main id="top">
+      <main id="main-content" tabindex="-1">
         <section class="hero">
           <div class="hero-copy reveal">
-            <p class="eyebrow"><span></span> Available for opportunities</p>
-            <h1>I turn <em>data</em> into decisions.</h1>
+            <p class="eyebrow"><span></span> Actuarial Science with IT graduate</p>
+            <h1>I turn <em>data</em><br />into decisions.</h1>
             <p class="hero-intro">
-              Actuarial Science &amp; IT graduate working at the intersection of analytics,
-              digital solutions, and human-centred problem solving.
+              Grounded in actuarial thinking, I’m exploring data analytics, technology, AI, and
+              digital innovation to develop practical, human-centred solutions to real-world challenges.
             </p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
-              <a class="text-link" href="assets/Immanuel-Isanya-CV.pdf" download>Download my CV <span aria-hidden="true">↓</span></a>
-              <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
+              <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
+              <a class="button button-secondary" href="assets/Immanuel-Isanya-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+              <a
+                class="button button-linkedin"
+                href="https://www.linkedin.com/in/emmanuel-isanya-b8783227b"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Connect on LinkedIn <span aria-hidden="true">↗</span></a>
             </div>
           </div>
 
           <div class="hero-visual reveal">
             <div class="portrait-frame">
               <img
-                class="portrait-placeholder"
-                src="assets/immanuel-isanya.png"
+                class="portrait-image"
+                src="assets/immanuel-isanya.jpg"
+                width="1152"
+                height="768"
+                fetchpriority="high"
+                decoding="async"
                 alt="Immanuel Isanya working on his laptop"
               />
-              <div class="floating-card card-top">
-                <span class="card-icon">▦</span>
-                <div><strong>Data Analysis</strong><small>Insight &amp; reporting</small></div>
-              </div>
               <div class="floating-card card-bottom">
                 <span class="status-dot"></span>
                 <div><strong>Open to work</strong><small>Data · IT · Digital</small></div>
@@ -70,11 +108,11 @@
           </div>
         </section>
 
-        <section class="metrics reveal" aria-label="Professional strengths">
-          <div><strong>6+</strong><span>Digital &amp; data disciplines</span></div>
-          <div><strong>5</strong><span>Professional roles</span></div>
-          <div><strong>3+</strong><span>Analytics toolsets</span></div>
-          <div><strong>1</strong><span>Purpose: useful impact</span></div>
+        <section class="metrics reveal" aria-label="Professional focus areas">
+          <div><strong>Actuarial</strong><span>Science with IT foundation</span></div>
+          <div><strong>Data</strong><span>Analytics &amp; decision support</span></div>
+          <div><strong>Technology</strong><span>AI &amp; digital innovation</span></div>
+          <div><strong>Impact</strong><span>Human-centred problem-solving</span></div>
         </section>
 
         <section class="section about" id="about">
@@ -105,33 +143,53 @@
           <div class="section-heading reveal">
             <p class="eyebrow"><span></span> Experience</p>
             <h2>Where I've contributed.</h2>
+            <p class="experience-intro">Selected roles across community technology, data, digital communications, and leadership. Date ranges are shown where confirmed.</p>
           </div>
-          <div class="timeline">
-            <article class="timeline-item reveal">
-              <div class="timeline-meta"><span>Current</span><span>Community &amp; Technology</span></div>
-              <h3>The Continental Pot</h3>
-              <p>Community and Technology Associate supporting community-focused digital initiatives.</p>
-            </article>
-            <article class="timeline-item reveal">
-              <div class="timeline-meta"><span>Brand</span><span>Digital Communications</span></div>
-              <h3>Mzinyi Africa</h3>
-              <p>Brand curator helping shape digital communications and organizational visibility.</p>
-            </article>
-            <article class="timeline-item reveal">
-              <div class="timeline-meta"><span>Data</span><span>Technology &amp; Literacy</span></div>
-              <h3>Elimu Fanaka</h3>
-              <p>Data intern and technology &amp; literacy program volunteer focused on practical impact.</p>
-            </article>
-            <article class="timeline-item reveal">
-              <div class="timeline-meta"><span>Operations</span><span>Customer Engagement</span></div>
-              <h3>Sun King Lighting Company</h3>
-              <p>Energy Officer supporting customer engagement and digital operations.</p>
-            </article>
-            <article class="timeline-item reveal">
-              <div class="timeline-meta"><span>Leadership</span><span>Chairperson</span></div>
-              <h3>TASSJOOUST</h3>
-              <p>Leadership experience coordinating members, activities, and organizational priorities.</p>
-            </article>
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <div class="timeline-period"><span class="timeline-date">2026–Present</span><span class="timeline-status">Current</span></div>
+              <div class="timeline-role">
+                <h3>Community &amp; Technology Associate</h3>
+                <p class="timeline-org">The Continental Pot</p>
+              </div>
+              <p class="timeline-description">Supporting community-focused digital initiatives.</p>
+            </li>
+            <li class="timeline-item reveal">
+              <div class="timeline-period"><span class="timeline-date">2024–2025</span></div>
+              <div class="timeline-role">
+                <h3>Data Intern</h3>
+                <p class="timeline-org">Elimu Fanaka</p>
+              </div>
+              <p class="timeline-description">Contributed to data work and technology and literacy programming.</p>
+            </li>
+            <li class="timeline-item reveal">
+              <div class="timeline-period"><span class="timeline-date">2024–2025</span></div>
+              <div class="timeline-role">
+                <h3>Energy Officer</h3>
+                <p class="timeline-org">Sun King Lighting Company</p>
+              </div>
+              <p class="timeline-description">Supported customer engagement and digital operations.</p>
+            </li>
+          </ol>
+          <div class="experience-additional">
+            <div class="experience-subheading">
+              <h3>Additional experience &amp; leadership</h3>
+              <p>These selected roles are included without date ranges.</p>
+            </div>
+            <div class="additional-role-grid">
+              <article class="additional-role reveal">
+                <p class="role-type">Digital communications</p>
+                <h4>Brand Curator</h4>
+                <p class="timeline-org">Mzinyi Africa</p>
+                <p>Contributed to brand communications and organizational visibility.</p>
+              </article>
+              <article class="additional-role reveal">
+                <p class="role-type">Student leadership</p>
+                <h4>Chairperson</h4>
+                <p class="timeline-org">TASSJOOUST</p>
+                <p>Leadership experience coordinating members, activities, and organizational priorities.</p>
+              </article>
+            </div>
           </div>
         </section>
 
@@ -141,43 +199,17 @@
               <p class="eyebrow"><span></span> Selected work</p>
               <h2>Projects &amp; capabilities.</h2>
             </div>
-            <p>A selection of areas where I apply data, technology, and creative problem solving.</p>
+            <p>Documented work is presented as case studies. Broader areas of practice remain clearly labelled as capabilities.</p>
           </div>
-          <div class="project-grid">
-            <article class="project-card project-card-large reveal">
-              <div class="project-art analytics-art">
-                <div class="chart-window">
-                  <div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                  <div class="chart-line"></div>
-                </div>
-              </div>
-              <div class="project-info">
-                <p>Data Analytics</p>
-                <h3>Analysis, Visualization &amp; Reporting</h3>
-                <div class="tags"><span>Excel</span><span>Stata</span><span>R</span><span>Power BI</span></div>
-              </div>
-            </article>
-            <article class="project-card reveal">
-              <div class="project-art data-art">
-                <div class="form-card"><span></span><span></span><span></span><b>✓</b></div>
-              </div>
-              <div class="project-info">
-                <p>Field Technology</p>
-                <h3>Digital Data Collection</h3>
-                <div class="tags"><span>KoboToolbox</span><span>Data quality</span></div>
-              </div>
-            </article>
-            <article class="project-card reveal">
-              <div class="project-art web-art">
-                <div class="browser-card"><i></i><i></i><i></i><b>&lt;/&gt;</b></div>
-              </div>
-              <div class="project-info">
-                <p>Web &amp; Digital</p>
-                <h3>Websites &amp; Digital Platforms</h3>
-                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-              </div>
-            </article>
-            <article class="project-card reveal">
+          <div class="project-filters" role="group" aria-label="Filter projects and capabilities">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="data-tools" aria-pressed="false">Data &amp; tools</button>
+            <button type="button" data-filter="learning-design" aria-pressed="false">Learning design</button>
+            <button type="button" data-filter="web-digital" aria-pressed="false">Web &amp; digital</button>
+          </div>
+          <p class="sr-only" id="project-filter-status" aria-live="polite" aria-atomic="true">Showing all 5 project and capability cards.</p>
+          <div class="project-grid project-showcase">
+            <article class="project-card project-case reveal" data-category="data-tools">
               <div class="project-art tracker-art">
                 <div class="tracker-dashboard" role="img" aria-label="Illustrative job search dashboard preview with demo labels, pipeline charts, and workflow tabs">
                   <div class="tracker-topbar">
@@ -203,23 +235,24 @@
                 </div>
               </div>
               <div class="project-info">
-                <p>Personal Project · Spreadsheet Dashboard</p>
+                <p class="project-kicker">Case study · Personal workflow</p>
                 <h3>Job Search Command Center</h3>
-                <p class="project-description">
-                  A next-action-focused job-search tracker for online and in-person opportunities,
-                  applications, follow-ups, networking, and field visits, with a dashboard for
-                  reviewing pipeline stages and job categories.
-                </p>
+                <dl class="project-facts">
+                  <div><dt>Objective</dt><dd>Bring job-search planning and next actions into one working view.</dd></div>
+                  <div><dt>Problem</dt><dd>Keep online and in-person opportunities, applications, networking, follow-ups, and field visits organized together.</dd></div>
+                  <div><dt>Contribution</dt><dd>Designed and built the workbook, dashboard, and tracking views.</dd></div>
+                  <div><dt>Tools</dt><dd>Microsoft Excel</dd></div>
+                  <div><dt>Deliverable</dt><dd>A workbook with an overview dashboard and opportunity, follow-up, and field-plan views. No measured results are claimed.</dd></div>
+                </dl>
                 <a
                   class="project-link"
                   href="https://docs.google.com/spreadsheets/d/1lXorxduYdG3DMOlt5xRb1oNim8wcMZTx/edit?usp=sharing"
                   target="_blank"
-                  rel="noreferrer"
-                >View the tracker <span aria-hidden="true">↗</span></a>
-                <div class="tags"><span>Excel</span><span>Data management</span></div>
+                  rel="noopener noreferrer"
+                >View the shared tracker <span aria-hidden="true">↗</span></a>
               </div>
             </article>
-            <article class="project-card reveal">
+            <article class="project-card project-case reveal" data-category="learning-design">
               <div class="project-art curriculum-art">
                 <div class="curriculum-pages">
                   <span class="curriculum-label">LEARN · PRACTICE · GROW</span>
@@ -229,19 +262,60 @@
                 </div>
               </div>
               <div class="project-info">
-                <p>Curriculum Design · Digital Literacy</p>
+                <p class="project-kicker">Case study · Learning design</p>
                 <h3>Technology Learning Curriculum</h3>
-                <p class="project-description">
-                  A self-designed, beginner-friendly curriculum for learners, teachers, and anyone
-                  who wants to start learning about technology from the basics.
-                </p>
+                <dl class="project-facts">
+                  <div><dt>Objective</dt><dd>Introduce technology basics to learners, teachers, and other beginners.</dd></div>
+                  <div><dt>Problem</dt><dd>Provide a clear, approachable starting path for people new to technology.</dd></div>
+                  <div><dt>Contribution</dt><dd>Designed a beginner-friendly technology curriculum.</dd></div>
+                  <div><dt>Tools</dt><dd>Google Docs shared curriculum document</dd></div>
+                  <div><dt>Deliverable</dt><dd>A shareable curriculum document. No learner reach or outcomes have been provided.</dd></div>
+                </dl>
                 <a
                   class="project-link"
                   href="https://docs.google.com/document/d/1IPFTIy8seGQLzu1RcBb14kuRzc0LABg8c2lLu1C34l8/edit?usp=sharing"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                 >View the curriculum <span aria-hidden="true">↗</span></a>
-                <div class="tags"><span>Technology</span><span>Learning design</span><span>Digital literacy</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="capabilities-heading">
+            <h3>Capability areas</h3>
+            <p>These describe areas of practice, not individual project case studies.</p>
+          </div>
+          <div class="project-grid capability-grid">
+            <article class="project-card capability-card reveal" data-category="data-tools">
+              <div class="project-art analytics-art" aria-hidden="true">
+                <div class="chart-window">
+                  <div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  <div class="chart-line"></div>
+                </div>
+              </div>
+              <div class="project-info">
+                <p class="project-kicker">Capability area · Data analytics</p>
+                <h3>Analysis, visualization &amp; reporting</h3>
+                <div class="tags"><span>Excel</span><span>Stata</span><span>R</span><span>Power BI</span></div>
+              </div>
+            </article>
+            <article class="project-card capability-card reveal" data-category="data-tools">
+              <div class="project-art data-art" aria-hidden="true">
+                <div class="form-card"><span></span><span></span><span></span><b>✓</b></div>
+              </div>
+              <div class="project-info">
+                <p class="project-kicker">Capability area · Field technology</p>
+                <h3>Digital data collection</h3>
+                <div class="tags"><span>KoboToolbox</span><span>Data quality</span></div>
+              </div>
+            </article>
+            <article class="project-card capability-card reveal" data-category="web-digital">
+              <div class="project-art web-art" aria-hidden="true">
+                <div class="browser-card"><i></i><i></i><i></i><b>&lt;/&gt;</b></div>
+              </div>
+              <div class="project-info">
+                <p class="project-kicker">Capability area · Web &amp; digital</p>
+                <h3>Websites &amp; digital platforms</h3>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
               </div>
             </article>
           </div>
@@ -271,7 +345,7 @@
                 <p>Philanthropy University · FHI360</p>
                 <h3>From Data Collection to Data Use</h3>
                 <span>Earned September 3, 2025</span>
-                <a class="certificate-link" href="assets/data-collection-to-use-certificate.jpg" target="_blank" rel="noreferrer">
+                <a class="certificate-link" href="assets/data-collection-to-use-certificate.jpg" target="_blank" rel="noopener noreferrer">
                   View certificate <span aria-hidden="true">↗</span>
                 </a>
               </div>
@@ -281,7 +355,7 @@
                 <p>Philanthropy University</p>
                 <h3>Branding 101</h3>
                 <span>Earned October 9, 2025</span>
-                <a class="certificate-link" href="assets/branding-101-certificate.jpg" target="_blank" rel="noreferrer">
+                <a class="certificate-link" href="assets/branding-101-certificate.jpg" target="_blank" rel="noopener noreferrer">
                   View certificate <span aria-hidden="true">↗</span>
                 </a>
               </div>
@@ -305,7 +379,7 @@
       <footer>
         <a class="brand" href="#top"><span class="brand-mark">II</span><span>Immanuel Isanya</span></a>
         <p>© <span id="year"></span> Immanuel Isanya</p>
-        <div><a href="https://github.com/Manuel-Statistic" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/emmanuel-isanya-b8783227b" target="_blank" rel="noreferrer">LinkedIn</a></div>
+        <div><a href="https://github.com/Manuel-Statistic" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/emmanuel-isanya-b8783227b" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
       </footer>
     </div>
     <script src="script.js"></script>
